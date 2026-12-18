@@ -26,6 +26,13 @@ def shortest_distance(block):
     if start_pos == end_pos:
         return 0
 
+    sr, sc = divmod(start_pos, cols)
+    er, ec = divmod(end_pos, cols)
+
+    # With no walls every cell is open, so the grid distance is Manhattan.
+    if 35 not in flat:
+        return abs(sr - er) + abs(sc - ec)
+
     # 0 means wall, closed, or already visited. 1 means open and unseen.
     open_cells = flat.translate(_WALL_AND_CLOSED)
     width = cols + 2
@@ -35,8 +42,6 @@ def shortest_distance(block):
         cells[dst:dst + cols] = open_cells[r * cols:(r + 1) * cols]
         dst += width
 
-    sr, sc = divmod(start_pos, cols)
-    er, ec = divmod(end_pos, cols)
     start = (sr + 1) * width + sc + 1
     end = (er + 1) * width + ec + 1
 
