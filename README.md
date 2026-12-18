@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/PZY-pzy451/makefun-maze-shortest-path/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
 [![reward](https://make.fun/badge/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447/PZY-pzy451/makefun-maze-shortest-path/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447)
 
-A fast Python 3.13 maze shortest-path solver for the make.fun bounty. It uses a padding-bordered byte-grid BFS with a Manhattan-distance fast path for wall-free grids.
+A fast Python 3.13 maze shortest-path solver for the make.fun bounty. It combines a padding-bordered byte-grid bidirectional BFS with exact shortcuts for wall-free grids, clear L-shaped routes and full wall-line separators, and uses one-way BFS for dense grids.
 
 ## Run it
 
